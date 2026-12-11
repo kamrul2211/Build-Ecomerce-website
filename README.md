@@ -10,7 +10,8 @@ A modern and responsive **E-Commerce Website** built using **HTML, CSS, Bootstra
 
 ## 📸 Website Preview
 
-<img width="1920" height="3311" alt="image" src="https://github.com/user-attachments/assets/bd2fb442-1e27-4a08-9c7e-fb6953bc563a" />
+<img width="1920" height="3447" alt="image" src="https://github.com/user-attachments/assets/8ffff9d7-3888-4df2-8cf1-2507f37aeb58" />
+
 
 
 > Replace `preview.png` with a screenshot of your homepage.
